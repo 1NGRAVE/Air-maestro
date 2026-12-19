@@ -1,0 +1,40 @@
+# Local state and environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+*.log
+/outputs/
+/dist/
+/build/
+/runtime/
+/models/
+*.zip
+*.7z
+*.rar
+
+# Release resources. Restore locally with tools/restore_assets.py.
+/assets/dll/
+/assets/models/
+/assets/score/prebaked/
+/assets/sf/*.sf2
+/assets/demo/*.mp4
+
+# Private captures, local notes and course files
+*.docx
+*.pptx
+*.avi
+*.mp4
+*.wav
+*.jsonl
+!/assets/demo/demo.jsonl
+*.bak

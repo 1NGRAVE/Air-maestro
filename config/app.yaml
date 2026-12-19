@@ -1,0 +1,36 @@
+# 应用层配置：路径、后端优先级、日志
+# 路径一律相对项目根目录；代码用 Path(__file__).parents[1] 解析，不依赖 cwd。
+
+app:
+  name: "空手指挥家"
+  version: "1.0.0"
+  debug_default: false
+
+score:
+  json: assets/score/theme.json
+  midi: assets/score/theme.mid
+  loop: true
+
+audio:
+  # 启动时按顺序探测，第一个可用的生效；都失败则报错退出
+  backend_priority:
+    - fluidsynth
+    - prebaked
+    - sine
+  prebaked_dir: assets/score/prebaked    # PrebakedBackend 的分轨缓存目录
+  panic_on_exit: true
+
+paths:
+  outputs: outputs
+  recordings: outputs/recordings
+  profile: outputs/profile
+  figures: outputs/figures
+
+logging:
+  level: INFO
+  file: outputs/run.log
+  console: true
+
+demo:
+  video: assets/demo/demo.mp4            # 可选：无摄像头时用视频回放
+  lock_hand: auto                        # auto / left / right

@@ -1,0 +1,74 @@
+{
+  "trajectories": {
+    "100": {
+      "clips": 20,
+      "estimates": 107,
+      "mean_abs_error": 1.893,
+      "max_abs_error": 4.722
+    },
+    "60": {
+      "clips": 20,
+      "estimates": 54,
+      "mean_abs_error": 0.741,
+      "max_abs_error": 2.607
+    },
+    "80": {
+      "clips": 20,
+      "estimates": 80,
+      "mean_abs_error": 1.502,
+      "max_abs_error": 3.84
+    }
+  },
+  "audio": {
+    "stages": [
+      {
+        "start_s": 0,
+        "hand_bpm": 60,
+        "played_bpm": 55.3
+      },
+      {
+        "start_s": 7,
+        "hand_bpm": 110,
+        "played_bpm": 114.53
+      },
+      {
+        "start_s": 15,
+        "hand_bpm": 80,
+        "played_bpm": 80.9
+      }
+    ],
+    "peak": 0.24947087466716766
+  },
+  "parts": {
+    "strings": {
+      "min_rms": 0.00831,
+      "max_rms": 0.036908,
+      "relative_min_db": -12.95
+    },
+    "woodwind": {
+      "min_rms": 0.005028,
+      "max_rms": 0.021848,
+      "relative_min_db": -12.76
+    },
+    "brass": {
+      "min_rms": 0.002389,
+      "max_rms": 0.010499,
+      "relative_min_db": -12.86
+    },
+    "percussion": {
+      "min_rms": 0.001347,
+      "max_rms": 0.006039,
+      "relative_min_db": -13.03
+    },
+    "piano": {
+      "min_rms": 0.00409,
+      "max_rms": 0.018307,
+      "relative_min_db": -13.02
+    },
+    "bass": {
+      "min_rms": 0.004516,
+      "max_rms": 0.019955,
+      "relative_min_db": -12.91
+    }
+  }
+}

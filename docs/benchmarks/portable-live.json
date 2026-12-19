@@ -1,0 +1,32 @@
+{
+  "canvas": [
+    1920,
+    1080
+  ],
+  "capture": {
+    "backend": "msmf",
+    "source": [
+      1280,
+      720
+    ],
+    "preview": [
+      960,
+      720
+    ],
+    "probe_fps": {
+      "hd": 10.6,
+      "sd": 9.7
+    }
+  },
+  "first_screen_s": 0.81,
+  "first_frame_s": 2.961,
+  "render_fps": 60.0,
+  "camera_fps": 9.9,
+  "inferred_fps": 10.0,
+  "camera_to_prediction_p95_ms": 11.91,
+  "underruns": 0,
+  "backend": "fluidsynth",
+  "peak": 0.15588703751564026,
+  "report": true,
+  "note_count": 36
+}

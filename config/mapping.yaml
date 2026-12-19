@@ -1,0 +1,127 @@
+# 手势 → 音乐 的语义映射
+# 这里是"意图层"的配置：预训练手势识别模型输出类别，本文件决定它对应什么音乐行为。
+# 降级方案：不自训模型、不采集训练数据，改用 MediaPipe 预训练 GestureRecognizer。
+# 改演出效果优先改这里，不要改代码。
+
+version: 2
+
+# 手势来源：MediaPipe 预训练 GestureRecognizer（Apache-2.0）
+source:
+  type: mediapipe_gesture_recognizer
+  model_path: assets/models/gesture_recognizer.task
+  running_mode: VIDEO
+  num_hands: 2
+  min_hand_detection_confidence: 0.5
+  min_tracking_confidence: 0.5
+  min_hand_presence_confidence: 0.5
+
+# 预训练模型输出的 8 个类别（原样，不要改）
+pretrained_classes:
+  - None
+  - Closed_Fist
+  - Open_Palm
+  - Pointing_Up
+  - Thumb_Down
+  - Thumb_Up
+  - Victory
+  - ILoveYou
+
+# 预训练类别 -> 本项目意图（按字符串映射，不依赖模型内部顺序）
+intent_map:
+  None: none
+  Closed_Fist: cutoff
+  Open_Palm: prep
+  Pointing_Up: cue
+  Thumb_Down: section_off
+  Thumb_Up: downbeat
+  Victory: tutti
+  ILoveYou: none
+
+gestures:
+  none:
+    action: hold
+
+  prep:
+    action: none               # 只点亮"准备"灯，不动音乐
+    ui_hint: "预备"
+
+  downbeat:
+    action: start
+    hold_s: 0.06              # 仅起拍缩短等待，仍须连续至少三帧
+    enter_sections: keep       # keep = 保持当前声部状态；all = 全奏进入
+    ui_hint: "起拍"
+
+  cutoff:
+    action: stop
+    ramp_beats: 2              # 两拍内渐弱到静音
+    ui_hint: "收束"
+
+  cue:
+    action: section_on
+    hold_s: 0.38               # 指向保持多久才算一次有效提示
+    toggle: true               # 再指一次 = 该声部退出
+    ui_hint: "声部提示"
+
+  tutti:
+    action: sections_all
+    hold_s: 0.80
+    ui_hint: "全奏"
+
+  section_off:
+    action: section_off
+    hold_s: 0.38
+    ui_hint: "声部退出"
+
+# V1 分区，保留兼容旧工具。实时选择用下方 selector。
+# 注意：镜像开启时 x 已经是用户视角，不要再翻
+cue_zones:
+  - { x_min: 0.00, x_max: 0.25, part: strings }
+  - { x_min: 0.25, x_max: 0.50, part: woodwind }
+  - { x_min: 0.50, x_max: 0.75, part: brass }
+  - { x_min: 0.75, x_max: 1.00, part: percussion }
+
+parts:
+  strings:
+    name: 弦乐
+    channel: 0
+    program: 48
+    color: [95, 179, 230]
+  woodwind:
+    name: 木管
+    channel: 1
+    program: 73
+    color: [95, 211, 176]
+  brass:
+    name: 铜管
+    channel: 2
+    program: 56
+    color: [232, 180, 74]
+  percussion:
+    name: 打击
+    channel: 3
+    program: 47
+    color: [232, 112, 74]
+
+  piano:
+    name: 钢琴
+    channel: 4
+    program: 0
+    color: [243, 155, 183]
+  bass:
+    name: 贝斯
+    channel: 5
+    program: 32
+    color: [174, 163, 255]
+
+initial_sections: [strings, piano]
+# 声部选择以掌心为准，中央两列三排，远端自动吸附
+selector:
+  columns: [0.39, 0.61]
+  rows: [0.35, 0.50, 0.65]
+  hysteresis: 0.023
+  release_frames: 4
+
+# 保底：无手势时音乐的自持行为
+fallback:
+  no_hand_after_s: 2.0         # 手离开画面超过这么久
+  no_hand_action: hold         # hold = 保持当前速度与力度，不渐弱

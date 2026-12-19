@@ -1,0 +1,1232 @@
+{
+  "name": "theme_8bars",
+  "bpm_ref": 80.0,
+  "beats_per_bar": 4,
+  "bars": 8,
+  "total_beats": 32,
+  "loop": true,
+  "parts": {
+    "strings": {
+      "name": "弦乐",
+      "channel": 0,
+      "program": 48
+    },
+    "woodwind": {
+      "name": "木管",
+      "channel": 1,
+      "program": 73
+    },
+    "brass": {
+      "name": "铜管",
+      "channel": 2,
+      "program": 56
+    },
+    "percussion": {
+      "name": "打击",
+      "channel": 3,
+      "program": 47
+    },
+    "piano": {
+      "name": "钢琴",
+      "channel": 4,
+      "program": 0
+    },
+    "bass": {
+      "name": "贝斯",
+      "channel": 5,
+      "program": 32
+    }
+  },
+  "notes": [
+    {
+      "part": "strings",
+      "pitch": 64,
+      "beat": 0.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 76,
+      "beat": 0,
+      "dur": 1.3,
+      "vel": 63
+    },
+    {
+      "part": "brass",
+      "pitch": 48,
+      "beat": 0.0,
+      "dur": 4.0,
+      "vel": 48
+    },
+    {
+      "part": "brass",
+      "pitch": 55,
+      "beat": 0.0,
+      "dur": 4.0,
+      "vel": 48
+    },
+    {
+      "part": "brass",
+      "pitch": 64,
+      "beat": 0.0,
+      "dur": 4.0,
+      "vel": 48
+    },
+    {
+      "part": "percussion",
+      "pitch": 36,
+      "beat": 0.0,
+      "dur": 1.0,
+      "vel": 78
+    },
+    {
+      "part": "piano",
+      "pitch": 60,
+      "beat": 0,
+      "dur": 0.65,
+      "vel": 99
+    },
+    {
+      "part": "bass",
+      "pitch": 36,
+      "beat": 0,
+      "dur": 1.42,
+      "vel": 85
+    },
+    {
+      "part": "strings",
+      "pitch": 67,
+      "beat": 1.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "piano",
+      "pitch": 64,
+      "beat": 1,
+      "dur": 0.65,
+      "vel": 76
+    },
+    {
+      "part": "piano",
+      "pitch": 60,
+      "beat": 1.5,
+      "dur": 0.32,
+      "vel": 52
+    },
+    {
+      "part": "strings",
+      "pitch": 72,
+      "beat": 2.0,
+      "dur": 1.5,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 79,
+      "beat": 2,
+      "dur": 1.3,
+      "vel": 63
+    },
+    {
+      "part": "piano",
+      "pitch": 67,
+      "beat": 2,
+      "dur": 0.65,
+      "vel": 87
+    },
+    {
+      "part": "bass",
+      "pitch": 43,
+      "beat": 2,
+      "dur": 1.42,
+      "vel": 76
+    },
+    {
+      "part": "piano",
+      "pitch": 64,
+      "beat": 3,
+      "dur": 0.65,
+      "vel": 72
+    },
+    {
+      "part": "strings",
+      "pitch": 71,
+      "beat": 3.5,
+      "dur": 0.5,
+      "vel": 92
+    },
+    {
+      "part": "piano",
+      "pitch": 60,
+      "beat": 3.5,
+      "dur": 0.32,
+      "vel": 52
+    },
+    {
+      "part": "bass",
+      "pitch": 36,
+      "beat": 3.5,
+      "dur": 0.42,
+      "vel": 62
+    },
+    {
+      "part": "strings",
+      "pitch": 74,
+      "beat": 4.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 71,
+      "beat": 4,
+      "dur": 1.3,
+      "vel": 63
+    },
+    {
+      "part": "brass",
+      "pitch": 43,
+      "beat": 4.0,
+      "dur": 4.0,
+      "vel": 48
+    },
+    {
+      "part": "brass",
+      "pitch": 50,
+      "beat": 4.0,
+      "dur": 4.0,
+      "vel": 48
+    },
+    {
+      "part": "brass",
+      "pitch": 59,
+      "beat": 4.0,
+      "dur": 4.0,
+      "vel": 48
+    },
+    {
+      "part": "percussion",
+      "pitch": 36,
+      "beat": 4.0,
+      "dur": 1.0,
+      "vel": 78
+    },
+    {
+      "part": "piano",
+      "pitch": 55,
+      "beat": 4,
+      "dur": 0.65,
+      "vel": 99
+    },
+    {
+      "part": "bass",
+      "pitch": 31,
+      "beat": 4,
+      "dur": 1.42,
+      "vel": 85
+    },
+    {
+      "part": "strings",
+      "pitch": 71,
+      "beat": 5.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "piano",
+      "pitch": 59,
+      "beat": 5,
+      "dur": 0.65,
+      "vel": 76
+    },
+    {
+      "part": "piano",
+      "pitch": 55,
+      "beat": 5.5,
+      "dur": 0.32,
+      "vel": 52
+    },
+    {
+      "part": "strings",
+      "pitch": 67,
+      "beat": 6.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 74,
+      "beat": 6,
+      "dur": 1.3,
+      "vel": 63
+    },
+    {
+      "part": "piano",
+      "pitch": 62,
+      "beat": 6,
+      "dur": 0.65,
+      "vel": 87
+    },
+    {
+      "part": "bass",
+      "pitch": 38,
+      "beat": 6,
+      "dur": 1.42,
+      "vel": 76
+    },
+    {
+      "part": "strings",
+      "pitch": 69,
+      "beat": 7.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "piano",
+      "pitch": 59,
+      "beat": 7,
+      "dur": 0.65,
+      "vel": 72
+    },
+    {
+      "part": "piano",
+      "pitch": 55,
+      "beat": 7.5,
+      "dur": 0.32,
+      "vel": 52
+    },
+    {
+      "part": "bass",
+      "pitch": 31,
+      "beat": 7.5,
+      "dur": 0.42,
+      "vel": 62
+    },
+    {
+      "part": "strings",
+      "pitch": 72,
+      "beat": 8.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 72,
+      "beat": 8,
+      "dur": 1.3,
+      "vel": 63
+    },
+    {
+      "part": "brass",
+      "pitch": 45,
+      "beat": 8.0,
+      "dur": 4.0,
+      "vel": 48
+    },
+    {
+      "part": "brass",
+      "pitch": 52,
+      "beat": 8.0,
+      "dur": 4.0,
+      "vel": 48
+    },
+    {
+      "part": "brass",
+      "pitch": 60,
+      "beat": 8.0,
+      "dur": 4.0,
+      "vel": 48
+    },
+    {
+      "part": "percussion",
+      "pitch": 36,
+      "beat": 8.0,
+      "dur": 1.0,
+      "vel": 78
+    },
+    {
+      "part": "piano",
+      "pitch": 57,
+      "beat": 8,
+      "dur": 0.65,
+      "vel": 99
+    },
+    {
+      "part": "bass",
+      "pitch": 33,
+      "beat": 8,
+      "dur": 1.42,
+      "vel": 85
+    },
+    {
+      "part": "strings",
+      "pitch": 76,
+      "beat": 9.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "piano",
+      "pitch": 60,
+      "beat": 9,
+      "dur": 0.65,
+      "vel": 76
+    },
+    {
+      "part": "piano",
+      "pitch": 57,
+      "beat": 9.5,
+      "dur": 0.32,
+      "vel": 52
+    },
+    {
+      "part": "strings",
+      "pitch": 69,
+      "beat": 10.0,
+      "dur": 2.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 76,
+      "beat": 10,
+      "dur": 1.3,
+      "vel": 63
+    },
+    {
+      "part": "piano",
+      "pitch": 64,
+      "beat": 10,
+      "dur": 0.65,
+      "vel": 87
+    },
+    {
+      "part": "bass",
+      "pitch": 40,
+      "beat": 10,
+      "dur": 1.42,
+      "vel": 76
+    },
+    {
+      "part": "piano",
+      "pitch": 60,
+      "beat": 11,
+      "dur": 0.65,
+      "vel": 72
+    },
+    {
+      "part": "piano",
+      "pitch": 57,
+      "beat": 11.5,
+      "dur": 0.32,
+      "vel": 52
+    },
+    {
+      "part": "bass",
+      "pitch": 33,
+      "beat": 11.5,
+      "dur": 0.42,
+      "vel": 62
+    },
+    {
+      "part": "strings",
+      "pitch": 77,
+      "beat": 12.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 69,
+      "beat": 12,
+      "dur": 1.3,
+      "vel": 63
+    },
+    {
+      "part": "brass",
+      "pitch": 41,
+      "beat": 12.0,
+      "dur": 4.0,
+      "vel": 48
+    },
+    {
+      "part": "brass",
+      "pitch": 48,
+      "beat": 12.0,
+      "dur": 4.0,
+      "vel": 48
+    },
+    {
+      "part": "brass",
+      "pitch": 57,
+      "beat": 12.0,
+      "dur": 4.0,
+      "vel": 48
+    },
+    {
+      "part": "percussion",
+      "pitch": 36,
+      "beat": 12.0,
+      "dur": 1.0,
+      "vel": 78
+    },
+    {
+      "part": "piano",
+      "pitch": 53,
+      "beat": 12,
+      "dur": 0.65,
+      "vel": 99
+    },
+    {
+      "part": "bass",
+      "pitch": 29,
+      "beat": 12,
+      "dur": 1.42,
+      "vel": 85
+    },
+    {
+      "part": "strings",
+      "pitch": 76,
+      "beat": 13.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "piano",
+      "pitch": 57,
+      "beat": 13,
+      "dur": 0.65,
+      "vel": 76
+    },
+    {
+      "part": "piano",
+      "pitch": 53,
+      "beat": 13.5,
+      "dur": 0.32,
+      "vel": 52
+    },
+    {
+      "part": "strings",
+      "pitch": 74,
+      "beat": 14.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 72,
+      "beat": 14,
+      "dur": 1.3,
+      "vel": 63
+    },
+    {
+      "part": "piano",
+      "pitch": 60,
+      "beat": 14,
+      "dur": 0.65,
+      "vel": 87
+    },
+    {
+      "part": "bass",
+      "pitch": 36,
+      "beat": 14,
+      "dur": 1.42,
+      "vel": 76
+    },
+    {
+      "part": "strings",
+      "pitch": 72,
+      "beat": 15.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "piano",
+      "pitch": 57,
+      "beat": 15,
+      "dur": 0.65,
+      "vel": 72
+    },
+    {
+      "part": "piano",
+      "pitch": 53,
+      "beat": 15.5,
+      "dur": 0.32,
+      "vel": 52
+    },
+    {
+      "part": "bass",
+      "pitch": 29,
+      "beat": 15.5,
+      "dur": 0.42,
+      "vel": 62
+    },
+    {
+      "part": "strings",
+      "pitch": 64,
+      "beat": 16.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 72,
+      "beat": 16.0,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "brass",
+      "pitch": 48,
+      "beat": 16.0,
+      "dur": 4.0,
+      "vel": 56
+    },
+    {
+      "part": "brass",
+      "pitch": 55,
+      "beat": 16.0,
+      "dur": 4.0,
+      "vel": 56
+    },
+    {
+      "part": "brass",
+      "pitch": 64,
+      "beat": 16.0,
+      "dur": 4.0,
+      "vel": 56
+    },
+    {
+      "part": "percussion",
+      "pitch": 36,
+      "beat": 16.0,
+      "dur": 0.5,
+      "vel": 90
+    },
+    {
+      "part": "piano",
+      "pitch": 60,
+      "beat": 16,
+      "dur": 0.65,
+      "vel": 99
+    },
+    {
+      "part": "bass",
+      "pitch": 36,
+      "beat": 16,
+      "dur": 1.42,
+      "vel": 85
+    },
+    {
+      "part": "woodwind",
+      "pitch": 76,
+      "beat": 16.5,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "strings",
+      "pitch": 67,
+      "beat": 17.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 79,
+      "beat": 17.0,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "piano",
+      "pitch": 64,
+      "beat": 17,
+      "dur": 0.65,
+      "vel": 76
+    },
+    {
+      "part": "woodwind",
+      "pitch": 84,
+      "beat": 17.5,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "piano",
+      "pitch": 60,
+      "beat": 17.5,
+      "dur": 0.32,
+      "vel": 52
+    },
+    {
+      "part": "strings",
+      "pitch": 72,
+      "beat": 18.0,
+      "dur": 1.5,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 79,
+      "beat": 18.0,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "percussion",
+      "pitch": 36,
+      "beat": 18.0,
+      "dur": 0.5,
+      "vel": 90
+    },
+    {
+      "part": "piano",
+      "pitch": 67,
+      "beat": 18,
+      "dur": 0.65,
+      "vel": 87
+    },
+    {
+      "part": "bass",
+      "pitch": 43,
+      "beat": 18,
+      "dur": 1.42,
+      "vel": 76
+    },
+    {
+      "part": "woodwind",
+      "pitch": 76,
+      "beat": 18.5,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "woodwind",
+      "pitch": 79,
+      "beat": 19.0,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "percussion",
+      "pitch": 43,
+      "beat": 19.0,
+      "dur": 0.5,
+      "vel": 90
+    },
+    {
+      "part": "piano",
+      "pitch": 64,
+      "beat": 19,
+      "dur": 0.65,
+      "vel": 72
+    },
+    {
+      "part": "strings",
+      "pitch": 71,
+      "beat": 19.5,
+      "dur": 0.5,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 84,
+      "beat": 19.5,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "piano",
+      "pitch": 60,
+      "beat": 19.5,
+      "dur": 0.32,
+      "vel": 52
+    },
+    {
+      "part": "bass",
+      "pitch": 36,
+      "beat": 19.5,
+      "dur": 0.42,
+      "vel": 62
+    },
+    {
+      "part": "strings",
+      "pitch": 74,
+      "beat": 20.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 71,
+      "beat": 20.0,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "brass",
+      "pitch": 43,
+      "beat": 20.0,
+      "dur": 4.0,
+      "vel": 56
+    },
+    {
+      "part": "brass",
+      "pitch": 50,
+      "beat": 20.0,
+      "dur": 4.0,
+      "vel": 56
+    },
+    {
+      "part": "brass",
+      "pitch": 59,
+      "beat": 20.0,
+      "dur": 4.0,
+      "vel": 56
+    },
+    {
+      "part": "percussion",
+      "pitch": 36,
+      "beat": 20.0,
+      "dur": 0.5,
+      "vel": 90
+    },
+    {
+      "part": "piano",
+      "pitch": 55,
+      "beat": 20,
+      "dur": 0.65,
+      "vel": 99
+    },
+    {
+      "part": "bass",
+      "pitch": 31,
+      "beat": 20,
+      "dur": 1.42,
+      "vel": 85
+    },
+    {
+      "part": "woodwind",
+      "pitch": 74,
+      "beat": 20.5,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "strings",
+      "pitch": 71,
+      "beat": 21.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 79,
+      "beat": 21.0,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "piano",
+      "pitch": 59,
+      "beat": 21,
+      "dur": 0.65,
+      "vel": 76
+    },
+    {
+      "part": "woodwind",
+      "pitch": 83,
+      "beat": 21.5,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "piano",
+      "pitch": 55,
+      "beat": 21.5,
+      "dur": 0.32,
+      "vel": 52
+    },
+    {
+      "part": "strings",
+      "pitch": 67,
+      "beat": 22.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 79,
+      "beat": 22.0,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "percussion",
+      "pitch": 36,
+      "beat": 22.0,
+      "dur": 0.5,
+      "vel": 90
+    },
+    {
+      "part": "piano",
+      "pitch": 62,
+      "beat": 22,
+      "dur": 0.65,
+      "vel": 87
+    },
+    {
+      "part": "bass",
+      "pitch": 38,
+      "beat": 22,
+      "dur": 1.42,
+      "vel": 76
+    },
+    {
+      "part": "woodwind",
+      "pitch": 74,
+      "beat": 22.5,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "strings",
+      "pitch": 69,
+      "beat": 23.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 79,
+      "beat": 23.0,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "percussion",
+      "pitch": 43,
+      "beat": 23.0,
+      "dur": 0.5,
+      "vel": 90
+    },
+    {
+      "part": "piano",
+      "pitch": 59,
+      "beat": 23,
+      "dur": 0.65,
+      "vel": 72
+    },
+    {
+      "part": "woodwind",
+      "pitch": 83,
+      "beat": 23.5,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "piano",
+      "pitch": 55,
+      "beat": 23.5,
+      "dur": 0.32,
+      "vel": 52
+    },
+    {
+      "part": "bass",
+      "pitch": 31,
+      "beat": 23.5,
+      "dur": 0.42,
+      "vel": 62
+    },
+    {
+      "part": "strings",
+      "pitch": 69,
+      "beat": 24.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 69,
+      "beat": 24.0,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "brass",
+      "pitch": 41,
+      "beat": 24.0,
+      "dur": 4.0,
+      "vel": 56
+    },
+    {
+      "part": "brass",
+      "pitch": 48,
+      "beat": 24.0,
+      "dur": 4.0,
+      "vel": 56
+    },
+    {
+      "part": "brass",
+      "pitch": 57,
+      "beat": 24.0,
+      "dur": 4.0,
+      "vel": 56
+    },
+    {
+      "part": "percussion",
+      "pitch": 36,
+      "beat": 24.0,
+      "dur": 0.5,
+      "vel": 90
+    },
+    {
+      "part": "piano",
+      "pitch": 53,
+      "beat": 24,
+      "dur": 0.65,
+      "vel": 99
+    },
+    {
+      "part": "bass",
+      "pitch": 29,
+      "beat": 24,
+      "dur": 1.42,
+      "vel": 85
+    },
+    {
+      "part": "woodwind",
+      "pitch": 72,
+      "beat": 24.5,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "strings",
+      "pitch": 72,
+      "beat": 25.0,
+      "dur": 1.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 77,
+      "beat": 25.0,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "piano",
+      "pitch": 57,
+      "beat": 25,
+      "dur": 0.65,
+      "vel": 76
+    },
+    {
+      "part": "woodwind",
+      "pitch": 81,
+      "beat": 25.5,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "piano",
+      "pitch": 53,
+      "beat": 25.5,
+      "dur": 0.32,
+      "vel": 52
+    },
+    {
+      "part": "strings",
+      "pitch": 77,
+      "beat": 26.0,
+      "dur": 2.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 77,
+      "beat": 26.0,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "percussion",
+      "pitch": 36,
+      "beat": 26.0,
+      "dur": 0.5,
+      "vel": 90
+    },
+    {
+      "part": "piano",
+      "pitch": 60,
+      "beat": 26,
+      "dur": 0.65,
+      "vel": 87
+    },
+    {
+      "part": "bass",
+      "pitch": 36,
+      "beat": 26,
+      "dur": 1.42,
+      "vel": 76
+    },
+    {
+      "part": "woodwind",
+      "pitch": 72,
+      "beat": 26.5,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "woodwind",
+      "pitch": 77,
+      "beat": 27.0,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "percussion",
+      "pitch": 43,
+      "beat": 27.0,
+      "dur": 0.5,
+      "vel": 90
+    },
+    {
+      "part": "piano",
+      "pitch": 57,
+      "beat": 27,
+      "dur": 0.65,
+      "vel": 72
+    },
+    {
+      "part": "woodwind",
+      "pitch": 81,
+      "beat": 27.5,
+      "dur": 0.45,
+      "vel": 72
+    },
+    {
+      "part": "piano",
+      "pitch": 53,
+      "beat": 27.5,
+      "dur": 0.32,
+      "vel": 52
+    },
+    {
+      "part": "bass",
+      "pitch": 29,
+      "beat": 27.5,
+      "dur": 0.42,
+      "vel": 62
+    },
+    {
+      "part": "strings",
+      "pitch": 76,
+      "beat": 28.0,
+      "dur": 2.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 76,
+      "beat": 28,
+      "dur": 1.3,
+      "vel": 63
+    },
+    {
+      "part": "brass",
+      "pitch": 48,
+      "beat": 28.0,
+      "dur": 4.0,
+      "vel": 56
+    },
+    {
+      "part": "brass",
+      "pitch": 55,
+      "beat": 28.0,
+      "dur": 4.0,
+      "vel": 56
+    },
+    {
+      "part": "brass",
+      "pitch": 64,
+      "beat": 28.0,
+      "dur": 4.0,
+      "vel": 56
+    },
+    {
+      "part": "percussion",
+      "pitch": 36,
+      "beat": 28.0,
+      "dur": 2.0,
+      "vel": 90
+    },
+    {
+      "part": "piano",
+      "pitch": 60,
+      "beat": 28,
+      "dur": 0.65,
+      "vel": 99
+    },
+    {
+      "part": "bass",
+      "pitch": 36,
+      "beat": 28,
+      "dur": 1.42,
+      "vel": 85
+    },
+    {
+      "part": "piano",
+      "pitch": 64,
+      "beat": 29,
+      "dur": 0.65,
+      "vel": 76
+    },
+    {
+      "part": "strings",
+      "pitch": 72,
+      "beat": 30.0,
+      "dur": 2.0,
+      "vel": 92
+    },
+    {
+      "part": "woodwind",
+      "pitch": 79,
+      "beat": 30,
+      "dur": 1.3,
+      "vel": 63
+    },
+    {
+      "part": "piano",
+      "pitch": 67,
+      "beat": 30,
+      "dur": 0.65,
+      "vel": 87
+    },
+    {
+      "part": "bass",
+      "pitch": 43,
+      "beat": 30,
+      "dur": 1.42,
+      "vel": 76
+    },
+    {
+      "part": "piano",
+      "pitch": 64,
+      "beat": 31,
+      "dur": 0.65,
+      "vel": 72
+    },
+    {
+      "part": "bass",
+      "pitch": 36,
+      "beat": 31.5,
+      "dur": 0.42,
+      "vel": 62
+    }
+  ]
+}

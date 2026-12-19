@@ -1,0 +1,29 @@
+{
+  "mode": "synthetic_label_with_sample_inference",
+  "requested": 30,
+  "completed": 30,
+  "device_latency_ms": 90.0,
+  "timings_ms": {
+    "hold": {
+      "p50": 67.02,
+      "p95": 67.64
+    },
+    "final_frame_inference": {
+      "p50": 20.36,
+      "p95": 21.97
+    },
+    "decision_to_dispatch": {
+      "p50": 1.92,
+      "p95": 13.97
+    },
+    "first_frame_to_dispatch": {
+      "p50": 89.35,
+      "p95": 103.58
+    },
+    "final_frame_to_dispatch": {
+      "p50": 22.23,
+      "p95": 36.72
+    }
+  },
+  "acoustic_loopback": false
+}

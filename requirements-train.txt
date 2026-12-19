@@ -1,0 +1,5 @@
+# 可选依赖（仅做实验/自训模型时才需要；当前方案用预训练手势模型，不需要 torch）
+# RTX 5060 = Blackwell (sm_120)，cu128 以下装不上，别用 cu126
+# 安装：.venv\Scripts\pip install -r requirements-train.txt
+--index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0

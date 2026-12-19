@@ -1,0 +1,7 @@
+# Preserve release bytes on Windows and on other platforms.
+* -text
+*.png binary
+*.jpg binary
+*.mid binary
+*.npz binary
+*.jsonl diff

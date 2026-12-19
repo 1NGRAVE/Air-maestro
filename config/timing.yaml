@@ -1,0 +1,105 @@
+# 时间与阈值参数 —— 全项目唯一真相源
+# 规则：代码里不许出现魔法数字，一律从这里读。
+# 改这里的值 = 改行为，改完必须跑 pytest 与 tools/env_check.py。
+
+camera:
+  index: 0
+  probe_frames: 16
+  min_fps: 25
+  inference_width: 640  # 预览保留高清，模型用原有宽度推理
+  width: 1280
+  height: 720
+  fps: 30
+  backend: msmf               # Windows 上优先请求 720p 30 FPS
+  fallback: {backend: dshow, width: 640, height: 480}
+  mirror: true                # true = 翻转画面后再送进模型（自拍视角）
+
+# 手势来源：MediaPipe 预训练 GestureRecognizer（含 21 点关键点 + 内置手势）
+# 降级方案：不自训模型、不采集训练数据
+gesture:
+  model_path: assets/models/gesture_recognizer.task
+  max_num_hands: 2
+  min_hand_detection_confidence: 0.5
+  min_tracking_confidence: 0.5
+  min_hand_presence_confidence: 0.5
+  lost_tolerance_frames: 5    # 连续丢几帧才算"手离开画面"
+
+smooth:
+  bpm_ema: 0.83
+  dyn_ema: 0.25
+  gesture_min_hold: 0.30     # 同类手势最短保持时间，防抖
+  gesture_vote: 3            # 同一手势连续出现几帧才算确认
+
+tempo:
+  min: 50
+  max: 130
+  rate_limit_bpm_per_s: 20.0 # 实际速度追目标的速率上限
+  snap_err_bpm: 25.0         # 误差超过它就允许在拍边界直接对齐
+  estimate_window_s: 2.0     # 用最近多少秒的轨迹估周期
+  min_peaks: 2               # 少于这个峰数就不更新速度
+  peak_prominence: 0.04      # 归一化幅度下的峰显著度
+  min_beat_interval_s: 0.25  # 离线轨迹分析
+  swing: 0.052
+  turn: 0.014
+  rearm_s: 0.39
+  reset_s: 1.40
+  follow_s: 1.45
+  pulse_s: 0.22
+  change_ratio: 0.13
+  missing_s: 0.32
+
+dynamics:
+  floor: 0.52                # 最低力度（不能完全无声，否则像卡了）
+  vel_min: 28
+  vel_max: 122
+  loud_y: 0.45
+  quiet_y: 0.74
+  center_window_s: 0.38
+  calibrated_span: 0.24
+  calibration_margin: [0.34, 0.82]
+  amplitude_weight: 0.08
+
+scheduler:
+  tick_ms: 5
+  lookahead_ms: 100
+  section_fade_ms: 80        # 声部淡入淡出
+
+audio:
+  samplerate: 48000
+  channels: 2
+  blocksize: 256
+  latency: low               # 实测 low=96ms，默认 186ms，别改回默认
+  master_gain: 0.8
+  sf2_path: assets/sf/FluidR3_GM.sf2
+  dll_dir: assets/dll/bin
+
+ui:
+  width: 1920
+  height: 1080
+  fps: 60
+  font_path: C:/Windows/Fonts/msyh.ttc
+  font_size: 24
+  fullscreen: false
+  history_s: 20
+
+# 运行时补充参数（保留原始识别和音乐阈值）
+runtime:
+  retry_s: 1.0
+  camera_errors: 30
+  trail_s: 0.5
+  event_s: 2.0
+  record_hz: 10
+  log_s: 1.0
+  calibration_s: [3, 5, 5]
+  low_light: 42
+  initial_dynamics: 0.72
+  phase_pull: 0.26
+  downstroke_s: 0.24
+  downstroke_distance: 0.22
+  convergence: 0.16
+  bake_step_bpm: 10
+  stress_s: 1200
+  benchmark_limit_ms: 200
+  probe_s: 0.25
+  note_release_s: 0.025
+  offline_gain: 0.65
